@@ -1,15 +1,19 @@
 {
-  "name": "assignment-5-api",
+  "name": "garvit-harkawat-assignment-5-portfolio",
   "version": "1.0.0",
-  "description": "Assignment 5 Express API",
+  "description": "Garvit Harkawat's personal portfolio assignment",
   "main": "index.js",
   "scripts": {
     "dev": "nodemon server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": [
+    "portfolio",
+    "garvit-harkawat",
+    "assignment-5"
+  ],
   "author": "Garvit Harkawat",
-  "license": "ISC",
+  "license": "MIT",
   "type": "commonjs",
   "dependencies": {
     "dotenv": "^17.4.2",
