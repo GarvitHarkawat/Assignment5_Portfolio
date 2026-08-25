@@ -20,11 +20,11 @@ const notFound = (message = "Not Found", errors = []) =>
 const conflict = (message = "Conflict", errors = []) =>
   createError(409, message, errors);
 
-module.exports = { 
-    createError, 
-    badRequest, 
-    unauthorized, 
-    forbidden, 
-    notFound, 
-    conflict 
+module.exports = {
+  createError,
+  badRequest,
+  unauthorized,
+  forbidden,
+  notFound,
+  conflict,
 };

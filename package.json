@@ -1,14 +1,14 @@
 {
   "name": "assignment_5",
   "version": "1.0.0",
-  "description": "",
+  "description": "Assignment 5 Express API",
   "main": "index.js",
   "scripts": {
     "dev": "nodemon server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "",
+  "author": "Garvit Harkawat",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {

@@ -23,7 +23,7 @@ const errorHandler = (err, req, res, next) => {
   if (err.code === 11000) {
     statusCode = 409;
     message = "Duplicate key error";
-    errors = [`${Object.keys(err.keyValue)} already exists`];
+    errors = [`${Object.keys(err.keyValue).join(", ")} already exists`];
   }
 
   // JWT errors
@@ -45,6 +45,10 @@ const errorHandler = (err, req, res, next) => {
 
   if (process.env.NODE_ENV !== "production") {
     response.stack = err.stack;
+  }
+
+  if (res.headersSent) {
+    return next(err);
   }
 
   res.status(statusCode).json(response);
